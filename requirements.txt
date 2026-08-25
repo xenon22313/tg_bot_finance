@@ -1,0 +1,4 @@
+pyTelegramBotAPI
+python-dotenv
+psycopg2-binary
+matplotlib
